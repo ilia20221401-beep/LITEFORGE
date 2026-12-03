@@ -1,0 +1,86 @@
+
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Liteforge.MainWindow"
+        Width="1000"
+        Height="680"
+        Title="LITEFORGE"
+        Background="#090B0E">
+
+  <Grid RowDefinitions="Auto,*"
+        ColumnDefinitions="220,*">
+
+    <Border Grid.ColumnSpan="2"
+            Background="#11151A"
+            Padding="20"
+            BorderBrush="#FFD21C"
+            BorderThickness="0,0,0,2">
+
+      <TextBlock Text="LITEFORGE // SYSTEM CONTROL"
+                 FontSize="25"
+                 FontWeight="Bold"
+                 Foreground="#FFD21C"/>
+    </Border>
+
+    <StackPanel Grid.Row="1"
+                Background="#101419"
+                Spacing="15"
+                Padding="15">
+
+      <Button Content="OVERVIEW" Click="Overview_Click"/>
+      <Button Content="QUICK BOOST" Click="Boost_Click"/>
+      <Button Content="DEEP SCAN" Click="Scan_Click"/>
+      <Button Content="ABOUT" Click="About_Click"/>
+
+    </StackPanel>
+
+    <ScrollViewer Grid.Row="1"
+                  Grid.Column="1">
+
+      <StackPanel Margin="30"
+                  Spacing="20">
+
+        <TextBlock Text="SYSTEM STATUS"
+                   FontSize="24"
+                   Foreground="#FFD21C"/>
+
+        <Border Background="#171D23"
+                Padding="20"
+                CornerRadius="8">
+
+          <StackPanel Spacing="12">
+
+            <TextBlock Text="CPU MONITOR"
+                       Foreground="#FFD21C"/>
+
+            <TextBlock x:Name="CpuText"
+                       Text="Loading..."
+                       FontSize="30"
+                       Foreground="White"/>
+
+            <TextBlock Text="MEMORY MONITOR"
+                       Foreground="#FFD21C"/>
+
+            <TextBlock x:Name="RamText"
+                       Text="Loading..."
+                       FontSize="30"
+                       Foreground="White"/>
+
+          </StackPanel>
+        </Border>
+
+        <Button Content="⚡ ONE CLICK BOOST"
+                Height="55"
+                Background="#FFD21C"
+                Foreground="#111111"
+                Click="Boost_Click"/>
+
+        <TextBlock x:Name="StatusText"
+                   Text="SYSTEM INITIALIZED"
+                   Foreground="#7CDB8A"
+                   FontSize="15"/>
+
+      </StackPanel>
+    </ScrollViewer>
+  </Grid>
+</Window>
